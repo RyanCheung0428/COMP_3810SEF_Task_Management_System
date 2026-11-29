@@ -408,7 +408,14 @@ textarea { resize: vertical; }
 
 .empty h2 { margin: 0; }
 
-@media (max-width: 480px) {
+@media (max-width: 600px) {
   main { padding-block: 1.25rem; }
   .panel { padding: 1rem; }
+  .task-search {
+    flex: 1 1 100%;
+    max-width: none;
+  }
+  .page-heading {
+    justify-content: space-between;
+  }
 }
