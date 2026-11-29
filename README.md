@@ -74,29 +74,29 @@ For field rules, response formats, and error codes, see the [API reference](./do
 Log in once before the demo (`-c cookies.txt` saves the session cookie):
 
 ```bash
-curl.exe -c cookies.txt --json "{\"username\":\"testtest\",\"password\":\"testtest\"}" "[https://comp-3810sef-group032.cloud.run/api/auth/login](https://comp-3810sef-group032.cloud.run/api/auth/login)"
+curl.exe -c cookies.txt --json "{\"username\":\"testtest\",\"password\":\"testtest\"}" "https://comp-3810sef-group032.cloud.run/api/auth/login"
 ```
 
 A successful login prints `{"message":"Signed in."}`.
 
 Create:
 ```bash
-curl.exe -b cookies.txt --json "{\"title\":\"Demo task\"}" "[https://comp-3810sef-group032.cloud.run/api/tasks](https://comp-3810sef-group032.cloud.run/api/tasks)"
+curl.exe -b cookies.txt --json "{\"title\":\"Demo task\"}" "https://comp-3810sef-group032.cloud.run/api/tasks"
 ```
 
 Read:
 ```bash
-curl.exe -X GET -b cookies.txt [https://comp-3810sef-group032.cloud.run/api/tasks](https://comp-3810sef-group032.cloud.run/api/tasks)
+curl.exe -X GET -b cookies.txt https://comp-3810sef-group032.cloud.run/api/tasks
 ```
 
 Update (replace `TASK_ID`):
 ```bash
-curl.exe -X PUT -b cookies.txt --json "{\"status\":\"Completed\"}" "[https://comp-3810sef-group032.cloud.run/api/tasks/TASK_ID](https://comp-3810sef-group032.cloud.run/api/tasks/TASK_ID)"
+curl.exe -X PUT -b cookies.txt --json "{\"status\":\"Completed\"}" "https://comp-3810sef-group032.cloud.run/api/tasks/taskid"
 ```
 
 Delete (replace `TASK_ID`):
 ```bash
-curl.exe -X DELETE -b cookies.txt [https://comp-3810sef-group032.cloud.run/api/tasks/TASK_ID](https://comp-3810sef-group032.cloud.run/api/tasks/TASK_ID)
+curl.exe -X DELETE -b cookies.txt https://comp-3810sef-group032.cloud.run/api/tasks/Task_id
 ```
 
 #### GCP ssh
