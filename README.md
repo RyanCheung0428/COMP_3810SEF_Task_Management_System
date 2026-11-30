@@ -86,9 +86,9 @@ TaskFlow is a personal task manager for the COMP 3810SEF Fall 2026 group project
 
 TaskFlow runs as an Express container on Google Cloud Run. The same hosted HTTPS address serves the web pages and REST API. [Open the Cloud Run demo](https://comp-3810sef-group032.cloud.run)
 
-- A push to the configured GitHub branch triggers Cloud Build to build the image from the root `Dockerfile` and deploy a new Cloud Run revision. [Cloud Run continuous deployment](https://docs.cloud.google.com/run/docs/continuous-deployment)
-- Cloud Run handles HTTPS and forwards requests to Express on the port supplied through `PORT`. The cloud setup uses `TRUST_PROXY=true` so Express recognizes proxied HTTPS requests and `COOKIE_SECURE=true` so the session cookie travels over HTTPS. [Cloud Run container runtime](https://docs.cloud.google.com/run/docs/container-contract)
-- Secret Manager supplies `MONGODB_URI` for the Atlas connection and `SESSION_SECRET` for signing session cookies. MongoDB Atlas stores accounts, tasks, and server-side sessions across container restarts and deployments. [Cloud Run secrets](https://docs.cloud.google.com/run/docs/configuring/services/secrets)
+- A push to the configured GitHub branch triggers Cloud Build to build the image from the root `Dockerfile` and deploy a new Cloud Run revision.
+- Cloud Run handles HTTPS and forwards requests to Express on the port supplied through `PORT`. The cloud setup uses `TRUST_PROXY=true` so Express recognizes proxied HTTPS requests and `COOKIE_SECURE=true` so the session cookie travels over HTTPS.
+- Secret Manager supplies `MONGODB_URI` for the Atlas connection and `SESSION_SECRET` for signing session cookies. MongoDB Atlas stores accounts, tasks, and server-side sessions across container restarts and deployments.
 
 ### Use the web pages
 
